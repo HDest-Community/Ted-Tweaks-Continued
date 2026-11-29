@@ -64,8 +64,8 @@ extend class HDHandlers{
 	}
 	//strips armour
 	void ChangeArmour(hdplayerpawn ppp){
-        let inva=HDPickup(ppp.findinventory("GarrisonArmour"));
-		let invb=HDPickup(ppp.findinventory("BattleArmour"));
+        let inva=HDPickup(ppp.findinventory("HDArmour"));
+		let invb=HDPickup(ppp.findinventory("HDArmourWorn"));
 		if(invb){
 			if(ppp.CheckStrip(ppp,invb)){
 				string msg=(Stringtable.Localize("$ARMOUR_REMOVE")..invb.gettag()..".");

@@ -124,7 +124,6 @@ class PortableLiteAmp:HDMagAmmo{
 
 		int chargedamount=mags[0];
 
-//console.printf(chargedamount.."   "..NITEVIS_MAXINTEGRITY-(chargedamount%NITEVIS_CYCLEUNIT));
 		let hpl=hdplayerpawn(owner);
 		bool blurred=false;
 		if (hpl.binvisible && hd_noblurwithliteamp == true) {blurred = true;}
