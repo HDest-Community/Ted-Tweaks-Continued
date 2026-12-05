@@ -20,6 +20,9 @@ user bool hd_newcompass = true;
 server bool tt_noskulldamage = false;
 server bool tt_bvel = false;
 server int tt_bloodbagmult = 1;
+server int tt_brontocell_weight = 2;
+server int tt_brontopack_weight = 2;
+server int tt_bronto_weight = 2;
 
 // Features - [Ted]
 server bool hd_vulcfixer = false;

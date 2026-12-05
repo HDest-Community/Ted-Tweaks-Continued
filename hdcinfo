@@ -3,6 +3,9 @@ setSpawnTableEntryWeight => { "tableName": "ClipReplaces", "name": "HD355BoxPick
 setSpawnTableEntryWeight => { "tableName": "ClipBoxReplaces", "name": "HD355BoxPickup", "weight": "2" }
 setSpawnTableEntryWeight => { "tableName": "ChainsawReplaces", "name": "Lumberjack", "weight": "8" }
 setSpawnTableEntryWeight => { "tableName": "ArchVileReplaces", "name": "Necromancer", "weight": "4" }
+setSpawnTableEntryWeight => { "tableName": "CellReplaces", "name": "BrontornisRound", "weight": "#tt_brontocell_weight" }
+setSpawnTableEntryWeight => { "tableName": "CellPackReplaces", "name": "BrontornisSpawner", "weight": "#tt_bronto_weight" }
+addSpawnTableSingleEntry => { "tableName": "CellPackReplaces", "name": "BrontornisRoundPack", "weight": "#tt_brontopack_weight", "persists": "true" }
 
 // New Spawns
 addSpawnTableSingleEntry => { "tableName": "ArmorBonusReplaces", "name": "YokaiSpawner", "weight": "1", "chance": "66", "persists": "true", "enabled": "#tt_spawning_overhaul" }

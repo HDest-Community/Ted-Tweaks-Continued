@@ -41,3 +41,12 @@ class SpectreHordeSpawner : ClusterSpawner {
         ClusterSpawner.MaxAttempts 40;
     }
 }
+
+class BrontornisRoundPack : ClusterSpawner {
+    default {
+        ClusterSpawner.actorClass 'BrontornisRound';
+        ClusterSpawner.maxSpawns 6;
+        ClusterSpawner.maxDist 4.0;
+        ClusterSpawner.MaxAttempts 40;
+    }
+}
