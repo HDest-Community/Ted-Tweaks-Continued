@@ -368,7 +368,6 @@ class ShellShade:Jackboot{
 		//$Category "Monsters/Hideous Destructor"
 		//$Title "Shellshade"
 		//$Sprite "SPOSA1"
-		tag "$TAG_BLURSPHEREZOMBIE";
 	}
 	override void postbeginplay(){
 		super.postbeginplay();
@@ -377,6 +376,7 @@ class ShellShade:Jackboot{
 	override void deathdrop(){
 		super.deathdrop();
 		A_SetRenderStyle(1,STYLE_Normal);
+		bspecialfiredamage=false;
 		if(bshadow){
 			if(random(0,3))A_DropItem("HDBlurSphere");
 			bshadow=false;

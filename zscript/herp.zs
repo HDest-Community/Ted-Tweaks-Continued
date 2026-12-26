@@ -247,6 +247,11 @@ class HERPBot:HDUPK{
 				&&!hitactor.bnevertarget
 				&&(hitactor.bismonster||hitactor.player)
 				&&(!hitactor.player||!(hitactor.player.cheats&CF_NOTARGET))
+				&&!hitactor.bspecialfiredamage
+				&&(
+					!hitactor.bshadow
+					||!random(0,5)
+				)
 				&&hitactor.health>random((hitactor.vel==(0,0,0))?0:-10,5)
 				&&hitactor.checksight(self)
 			){
@@ -554,7 +559,6 @@ class BrokenHERP:HERPBot{
 			if(battery<0){
 				ammo[0]=0;ammo[1]=0;ammo[2]=0;
 			}
-			A_NoBlocking();
 			A_SpawnPickup();
 		}stop;
 	}

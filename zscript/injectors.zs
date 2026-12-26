@@ -106,6 +106,18 @@ class PortableStimpack:HDWeapon{
 		stop;
 	}
 
+	//if you pick up another stim before the spent one is dropped,
+	//the spent one can get buried in the stack taking up space.
+	//this checks the current stim immediately before that happens.
+	override void actualpickup(actor other,bool silent){
+		let stt=HDWeapon(other.findinventory(getclass()));
+		if(
+			stt
+			&&(stt.weaponstatus[0]&INJECTF_SPENT)
+		)other.DropInventory(stt);
+		super.actualpickup(other,silent);
+	}
+
 	action void A_InjectorReachDown(){
 		if(hdplayerpawn(self))hdplayerpawn(self).gunbraced=false;
 		if(invoker.weaponstatus[0]&INJECTF_SPENT||invoker.weaponstatus[0]&INJECTF_HOLDINGFIRE){

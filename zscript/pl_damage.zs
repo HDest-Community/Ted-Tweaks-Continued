@@ -92,18 +92,6 @@ extend class HDPlayerPawn{
 			!(flags&DMG_FORCED)
 			&&damage!=TELEFRAG_DAMAGE
 		){
-			if(
-				binvulnerable||!bshootable
-				||(player&&(
-					player.cheats&(CF_GODMODE2|CF_GODMODE)
-				))
-			){
-				A_TakeInventory("Heat");
-				burncount=0;
-				aggravateddamage=0;
-				oldwoundcount=0;
-				return 0;
-			}
 			double dfl=damage*hd_damagefactor;
 			damage=int(dfl);
 			if(frandom(0,1)<dfl-damage)damage++;
@@ -163,6 +151,23 @@ extend class HDPlayerPawn{
 			}
 		}
 
+		//player invulnverable
+		if(
+			!(flags&DMG_FORCED)
+			&&damage!=TELEFRAG_DAMAGE
+			&&(
+				binvulnerable||!bshootable
+				||(player&&(
+					player.cheats&(CF_GODMODE2|CF_GODMODE)
+				))
+			)
+		){
+			A_TakeInventory("Heat");
+			burncount=0;
+			aggravateddamage=0;
+			oldwoundcount=0;
+			return -1;
+		}
 
 		//excess hp
 		if(mod=="maxhpdrain"){

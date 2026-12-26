@@ -138,6 +138,11 @@ class DERPBot:HDUPK{
 				flags&LOF_NOJUMP
 				&&target
 				&&target.health>0
+				&&!target.bspecialfiredamage
+				&&(
+					!target.bshadow
+					||!random(0,7)
+				)
 				&&checksight(target)
 			)setstatelabel("missile");
 	}
@@ -307,25 +312,24 @@ class DERPBot:HDUPK{
 		}goto spawn2;
 	give:
 		DERP A 0{
-			stuckline=null;bnogravity=false;
-			oldcmd=cmd;
-			if(cmd!=DERP_IDLE){
-				A_StartSound("weapons/rifleclick2",CHAN_AUTO);
-				cmd=DERP_IDLE;
-			}
 			let ddd=DERPUsable(spawn("DERPUsable",pos));
 			if(ddd){
 				ddd.weaponstatus[DERPS_AMMO]=ammo;
 				ddd.weaponstatus[DERPS_BOTID]=botid;
-				ddd.weaponstatus[DERPS_MODE]=oldcmd;
+				ddd.weaponstatus[DERPS_MODE]=cmd;
 				if(health<1)ddd.weaponstatus[0]|=DERPF_BROKEN;
 				ddd.translation=self.translation;
 				grabthinker.grab(target,ddd);
+				if(cmd!=DERP_IDLE){
+					ddd.A_StartSound("weapons/rifleclick2",CHAN_AUTO);
+					cmd=DERP_IDLE;
+				}
 			}
 			destroy();
-			DERPController.GiveController(target);
-			return;
-		}goto spawn;
+			DERPController.GiveController(master);
+			if(master!=target)DERPController.GiveController(target);
+		}stop;
+
 	spawn:
 		DERP A 0 nodelay A_JumpIf(!!stuckline,"stuck");
 	spawn2:
