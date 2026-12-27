@@ -50,3 +50,77 @@ class BrontornisRoundPack : ClusterSpawner {
         ClusterSpawner.MaxAttempts 40;
     }
 }
+
+// Technically not a cluster spawner but close enough. - [Tavi]
+class TT_DecoPusher:IdleDummy
+{
+	states
+    {
+	spawn:
+		TNT1 A 0 nodelay
+        {
+			int times=random(1,5);
+			class<actor> thingy="HDGoreBits";
+            if(!random(0,6))
+            {
+                thingy="HDCandle";
+			    times=1;
+            }
+			else if(!random(0,12))
+            {
+				if(!random(0,6))thingy="HDBarrel";
+				else thingy="HDFireCan";
+			}
+            else if(!random(0,2))
+            {
+                times=random(2,6);
+
+				switch(random(0,12))
+                {
+				    case 0: thingy="HDSpentShell";times*=random(1,3);break;
+				    case 1: thingy="HDSpent9mm";times*=random(1,5);break;
+				    case 2: thingy="HDSpent7mm";times*=random(1,3);break;
+				    case 3: thingy="TerrorCasing";times=random(1,3);break;
+				    case 6: thingy="HDFumblingShell";times=random(1,4);break;
+				    case 7: thingy="HDDirtyMagazine";times=random(1,2);break;
+				    case 8: thingy="HDAB";times=1;break;
+				    case 9: thingy="HDPistolPartialMag";times=random(1,3);break;
+				    case 10: thingy="HDSMGPartialMag";times=random(1,2);break;
+				    case 11: thingy="ZM66DroppedRound";times=random(1,42);break;
+				    case 12: thingy="PortableLadder";times=1;break;
+				}
+		    }
+            if(!random(0,4))
+            {    
+                flinetracedata spawnpos;
+            
+                for(int i=0;i<times;i++)
+                {
+			    	LineTrace(frandom(0,360),frandom(0,96),frandom(-45,45),offsetz:32,data:spawnpos);
+			    	actor aaa=spawn(thingy,spawnpos.hitlocation-spawnpos.hitdir,ALLOW_REPLACE);
+                    if(aaa)aaa.setz(aaa.floorz);
+			    }
+            }
+	    }
+        Stop;
+    }
+}
+
+class HDPistolPartialMag:IdleDummy
+{
+	override void postbeginplay()
+    {
+		super.postbeginplay();
+		HDMagAmmo.SpawnMag(self,"HD9mMag15",random(0,9));
+		destroy();
+	}
+}
+class HDSMGPartialMag:IdleDummy
+{
+	override void postbeginplay()
+    {
+		super.postbeginplay();
+		HDMagAmmo.SpawnMag(self,"HD9mMag30",random(0,13));
+		destroy();
+	}
+}

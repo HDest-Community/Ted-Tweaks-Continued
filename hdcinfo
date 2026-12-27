@@ -11,52 +11,69 @@ addSpawnTableSingleEntry => { "tableName": "CellPackReplaces", "name": "Brontorn
 
 // Hurtfloors
 addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "HurtfloorSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "5", "chance": "32", "persists": "true" }
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "HurtfloorSectorSpawnerReplaces", "name": "DecoPusher", "weight": "2", "chance": "64", "persists": "true" }
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "HurtfloorSectorSpawnerReplaces", "name": "BFGNecroShard", "weight": "1", "chance": "128", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "HurtfloorSectorSpawnerReplaces", "name": "TT_DecoPusher", "weight": "2", "chance": "64", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "HurtfloorSectorSpawnerReplaces", "name": "BFGNecroShard", "weight": "1", "chance": "64", "persists": "true" }
 
 // Outdoors
-addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "5", "chance": "32", "persists": "true" }
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "DecoPusher", "weight": "2", "chance": "64", "persists": "true" }
-addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "HDCasingBits", "weight": "1", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "6", "chance": "128", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "TT_DecoPusher", "weight": "4", "chance": "256", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "HDCasingBits", "weight": "2", "chance": "96", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "HDShortBlueTorch", "weight": "1", "chance": "96", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "HDShortGreenTorch", "weight": "1", "chance": "96", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "HDShortRedTorch", "weight": "1", "chance": "96", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "HDBlueTorch", "weight": "1", "chance": "96", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "HDGreenTorch", "weight": "1", "chance": "96", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "HDRedTorch", "weight": "1", "chance": "96", "persists": "true" }
 
 // Secrets
-addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "HDAB", "weight": "10", "chance": "32", "persists": "true" }
-addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "LeetAttachment_Spawner", "weight": "5", "chance": "64", "persists": "true" }
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "HDWeaponCrate", "weight": "3", "chance": "96", "persists": "true" }
-addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "BackpackReplaces", "weight": "2", "chance": "128", "persists": "true" }
-addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "CivvieDropper", "weight": "1", "chance": "192", "persists": "true" }
-addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "HDOperator", "weight": "1", "chance": "256", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "HDAB", "weight": "10", "chance": "16", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "LeetAttachment_Spawner", "weight": "5", "chance": "32", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "HDWeaponCrate", "weight": "3", "chance": "24", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "BackpackReplaces", "weight": "2", "chance": "64", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "CivvieDropper", "weight": "1", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "HDOperator", "weight": "1", "chance": "128", "persists": "true" }
 
 // Brightest Sectors
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightestSectorSpawnerReplaces", "name": "DecoPusher", "weight": "1", "chance": "1", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightestSectorSpawnerReplaces", "name": "TT_DecoPusher", "weight": "4", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightestSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "2", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightestSectorSpawnerReplaces", "name": "HDCasingBits", "weight": "1", "chance": "128", "persists": "true" }
 
 // Brighter Sectors
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrighterSectorSpawnerReplaces", "name": "DecoPusher", "weight": "1", "chance": "1", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrighterSectorSpawnerReplaces", "name": "TT_DecoPusher", "weight": "4", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrighterSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "2", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrighterSectorSpawnerReplaces", "name": "HDCasingBits", "weight": "1", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrighterSectorSpawnerReplaces", "name": "HDBarrel", "weight": "1", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrighterSectorSpawnerReplaces", "name": "HDFireCan", "weight": "1", "chance": "128", "persists": "true" }
 
 // Bright Sectors
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightSectorSpawnerReplaces", "name": "DecoPusher", "weight": "4", "chance": "4", "persists": "true" }
-addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "2", "chance": "32", "persists": "true" }
-addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightSectorSpawnerReplaces", "name": "HDCasingBits", "weight": "1", "chance": "64", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightSectorSpawnerReplaces", "name": "TT_DecoPusher", "weight": "4", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "2", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightSectorSpawnerReplaces", "name": "HDCasingBits", "weight": "1", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightSectorSpawnerReplaces", "name": "HDBarrel", "weight": "1", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightSectorSpawnerReplaces", "name": "HDFireCan", "weight": "1", "chance": "128", "persists": "true" }
 
 // Dark Sectors
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "DecoPusher", "weight": "2048", "chance": "4", "persists": "true" }
-addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "1024", "chance": "8", "persists": "true" }
-addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "HDCasingBits", "weight": "512", "chance": "16", "persists": "true" }
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "UaS_Glowstick", "weight": "256", "chance": "32", "persists": "true" }
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "UaS_Flare", "weight": "128", "chance": "64", "persists": "true" }
-addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "SpectreReplaces", "weight": "1", "chance": "8", "persists": "true" }
-
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "TT_DecoPusher", "weight": "6", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "4", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "HDCasingBits", "weight": "4", "chance": "128", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "UaS_Glowstick", "weight": "2", "chance": "256", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "UaS_Flare", "weight": "2", "chance": "256", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "SpectreReplaces", "weight": "1", "chance": "128", "persists": "true" }
 // Darker Sectors
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkerSectorSpawnerReplaces", "name": "DecoPusher", "weight": "512", "chance": "16", "persists": "true" }
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkerSectorSpawnerReplaces", "name": "UaS_Glowstick", "weight": "256", "chance": "32", "persists": "true" }
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkerSectorSpawnerReplaces", "name": "UaS_Flare", "weight": "128", "chance": "64", "persists": "true" }
-addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkerSectorSpawnerReplaces", "name": "SpectreReplaces", "weight": "1", "chance": "16", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkerSectorSpawnerReplaces", "name": "TT_DecoPusher", "weight": "6", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkerSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "4", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkerSectorSpawnerReplaces", "name": "HDCasingBits", "weight": "4", "chance": "128", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkerSectorSpawnerReplaces", "name": "UaS_Glowstick", "weight": "2", "chance": "256", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkerSectorSpawnerReplaces", "name": "UaS_Flare", "weight": "2", "chance": "256", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkerSectorSpawnerReplaces", "name": "SpectreReplaces", "weight": "1", "chance": "128", "persists": "true" }
 
 // Darkest Sectors
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkestSectorSpawnerReplaces", "name": "DecoPusher", "weight": "256", "chance": "16", "persists": "true" }
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkestSectorSpawnerReplaces", "name": "UaS_Glowstick", "weight": "128", "chance": "64", "persists": "true" }
-addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkestSectorSpawnerReplaces", "name": "UaS_Flare", "weight": "64", "chance": "128", "persists": "true" }
-addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkestSectorSpawnerReplaces", "name": "SpectreReplaces", "weight": "1", "chance": "32", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkestSectorSpawnerReplaces", "name": "TT_DecoPusher", "weight": "6", "chance": "256", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkestSectorSpawnerReplaces", "name": "UaS_Glowstick", "weight": "2", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkestSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "4", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkestSectorSpawnerReplaces", "name": "HDCasingBits", "weight": "4", "chance": "128", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkestSectorSpawnerReplaces", "name": "UaS_Flare", "weight": "2", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkestSectorSpawnerReplaces", "name": "SpectreReplaces", "weight": "1", "chance": "128", "persists": "true" }
 
 // New Spawns
 addSpawnTableSingleEntry => { "tableName": "ArmorBonusReplaces", "name": "YokaiSpawner", "weight": "1", "chance": "66", "persists": "true", "enabled": "#tt_spawning_overhaul" }
