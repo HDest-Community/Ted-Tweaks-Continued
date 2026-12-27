@@ -13,6 +13,7 @@ user bool tt_lowhealth_effects = false;
 user float tt_lowhealth_int = 50;
 server bool tt_noinvulncolor = true;
 server bool tt_spawning_overhaul = true;
+server bool tt_sectorspawners_enabled = true;
 server bool hd_easierclimbing = true;
 server bool hd_radsuitoverlay = true;
 server bool hd_incapgrabs = false;

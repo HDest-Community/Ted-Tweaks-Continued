@@ -7,6 +7,57 @@ setSpawnTableEntryWeight => { "tableName": "CellReplaces", "name": "BrontornisRo
 setSpawnTableEntryWeight => { "tableName": "CellPackReplaces", "name": "BrontornisSpawner", "weight": "#tt_bronto_weight" }
 addSpawnTableSingleEntry => { "tableName": "CellPackReplaces", "name": "BrontornisRoundPack", "weight": "#tt_brontopack_weight", "persists": "true" }
 
+// Sector Spawners
+
+// Hurtfloors
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "HurtfloorSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "5", "chance": "32", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "HurtfloorSectorSpawnerReplaces", "name": "DecoPusher", "weight": "2", "chance": "64", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "HurtfloorSectorSpawnerReplaces", "name": "BFGNecroShard", "weight": "1", "chance": "128", "persists": "true" }
+
+// Outdoors
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "5", "chance": "32", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "DecoPusher", "weight": "2", "chance": "64", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "OutdoorSectorSpawnerReplaces", "name": "HDCasingBits", "weight": "1", "chance": "128", "persists": "true" }
+
+// Secrets
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "HDAB", "weight": "10", "chance": "32", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "LeetAttachment_Spawner", "weight": "5", "chance": "64", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "HDWeaponCrate", "weight": "3", "chance": "96", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "BackpackReplaces", "weight": "2", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "CivvieDropper", "weight": "1", "chance": "192", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "SecretSectorSpawnerReplaces", "name": "HDOperator", "weight": "1", "chance": "256", "persists": "true" }
+
+// Brightest Sectors
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightestSectorSpawnerReplaces", "name": "DecoPusher", "weight": "1", "chance": "1", "persists": "true" }
+
+// Brighter Sectors
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrighterSectorSpawnerReplaces", "name": "DecoPusher", "weight": "1", "chance": "1", "persists": "true" }
+
+// Bright Sectors
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightSectorSpawnerReplaces", "name": "DecoPusher", "weight": "4", "chance": "4", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "2", "chance": "32", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "BrightSectorSpawnerReplaces", "name": "HDCasingBits", "weight": "1", "chance": "64", "persists": "true" }
+
+// Dark Sectors
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "DecoPusher", "weight": "2048", "chance": "4", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "HDGoreBits", "weight": "1024", "chance": "8", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "HDCasingBits", "weight": "512", "chance": "16", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "UaS_Glowstick", "weight": "256", "chance": "32", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "UaS_Flare", "weight": "128", "chance": "64", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkSectorSpawnerReplaces", "name": "SpectreReplaces", "weight": "1", "chance": "8", "persists": "true" }
+
+// Darker Sectors
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkerSectorSpawnerReplaces", "name": "DecoPusher", "weight": "512", "chance": "16", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkerSectorSpawnerReplaces", "name": "UaS_Glowstick", "weight": "256", "chance": "32", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkerSectorSpawnerReplaces", "name": "UaS_Flare", "weight": "128", "chance": "64", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkerSectorSpawnerReplaces", "name": "SpectreReplaces", "weight": "1", "chance": "16", "persists": "true" }
+
+// Darkest Sectors
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkestSectorSpawnerReplaces", "name": "DecoPusher", "weight": "256", "chance": "16", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkestSectorSpawnerReplaces", "name": "UaS_Glowstick", "weight": "128", "chance": "64", "persists": "true" }
+addSpawnTableSingleEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkestSectorSpawnerReplaces", "name": "UaS_Flare", "weight": "64", "chance": "128", "persists": "true" }
+addSpawnTableNestedEntry => { "enabled": "#tt_sectorspawners_enabled", "tableName": "DarkestSectorSpawnerReplaces", "name": "SpectreReplaces", "weight": "1", "chance": "32", "persists": "true" }
+
 // New Spawns
 addSpawnTableSingleEntry => { "tableName": "ArmorBonusReplaces", "name": "YokaiSpawner", "weight": "1", "chance": "66", "persists": "true", "enabled": "#tt_spawning_overhaul" }
 addSpawnTableSingleEntry => { "tableName": "ArmorBonusReplaces", "name": "MassFragSpawns", "weight": "1", "chance": "25", "persists": "true", "enabled": "#tt_spawning_overhaul" }
@@ -435,6 +486,145 @@ newMerchantStoreItem => { "type": "medical", "category": "$MERCH_CAT_MEDICAL", "
 newMerchantStoreItem => { "type": "medical", "category": "$MERCH_CAT_MEDICAL", "item": "UaS_GlowstickPack", "icon": "HSCVA0", "displayName": "$MERCH_TAG_PACKS", "basePrice": "10", "flavorText": "$MERCH_FLAVOR_PACKS" }
 newMerchantStoreItem => { "type": "medical", "category": "$MERCH_CAT_MEDICAL", "item": "UaS_FlarePack", "icon": "HSCVA0", "displayName": "$MERCH_TAG_PACKS", "basePrice": "10", "flavorText": "$MERCH_FLAVOR_PACKS" }
 newMerchantStoreItem => { "type": "medical", "category": "$MERCH_CAT_MEDICAL", "item": "UaS_SecondFleshPackage", "icon": "HSCVA0", "displayName": "$MERCH_TAG_PACKS", "basePrice": "25", "flavorText": "$MERCH_FLAVOR_PACKS" }
+
+// Item Merchant
+newMerchantStoreItem => { "enabled": "#hdm_enable_armourpatchkit", "type": "item", "category": "$MERCH_CAT_ARMOURPATCHKIT", "item": "HDArmorPatchKit", "icon": "APKTA0", "displayName": "$MERCH_TAG_ARMOURPATCHKIT", "basePrice": "250", "flavorText": "$MERCH_FLAVOR_ARMOURPATCHKIT" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_barricade", "type": "item", "category": "$MERCH_CAT_BARRICADE", "item": "HDDeployableBarricade", "icon": "DABRB0", "displayName": "$MERCH_TAG_BARRICADE", "basePrice": "700", "flavorText": "$MERCH_FLAVOR_BARRICADE" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_boosterjets", "type": "item", "category": "$MERCH_CAT_BOOSTERJETS", "item": "HDBoosterJets", "icon": "BSJTA0", "displayName": "$MERCH_TAG_BOOSTERJETS", "basePrice": "320", "flavorText": "$MERCH_FLAVOR_BOOSTERJETS" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_dsd", "type": "item", "category": "$MERCH_CAT_DSD", "item": "DSDInterface", "icon": "DSDDA0", "displayName": "$MERCH_TAG_DSD", "basePrice": "600", "flavorText": "$MERCH_FLAVOR_DSD" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_fak", "type": "item", "category": "$MERCH_CAT_FAK", "item": "HDFieldAssemblyKit", "icon": "FAKTA0", "displayName": "$MERCH_TAG_FAK", "basePrice": "400", "flavorText": "$MERCH_FLAVOR_FAK" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_hacked7mmreloader", "type": "item", "category": "$MERCH_CAT_HACKED7MMRELOADER", "item": "HackedReloader", "icon": "HRLDA0", "displayName": "$MERCH_TAG_HACKED7MMRELOADER", "basePrice": "200", "flavorText": "$MERCH_FLAVOR_HACKED7MMRELOADER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_ladderlauncher", "type": "item", "category": "$MERCH_CAT_LADDERLAUNCHER", "item": "HDLadderLauncher", "icon": "LLCHZ0", "displayName": "$MERCH_TAG_LADDERLAUNCHER", "basePrice": "200", "flavorText": "$MERCH_FLAVOR_LADDERLAUNCHER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_mrl", "type": "item", "category": "$MERCH_CAT_MRL", "item": "HDMagazineReloader", "icon": "MRLDA0", "displayName": "$MERCH_TAG_MRL", "basePrice": "200", "flavorText": "$MERCH_FLAVOR_MRL" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_personalshieldgen", "type": "item", "category": "$MERCH_CAT_PERSONALSHIELDGEN", "item": "HDPersonalShieldGenerator", "icon": "PSH0A0", "displayName": "$MERCH_TAG_PERSONALSHIELDGEN", "basePrice": "1200", "flavorText": "$MERCH_FLAVOR_PERSONALSHIELDGEN" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_portableteleporter", "type": "item", "category": "$MERCH_CAT_PORTABLETELEPORTER", "item": "HDTeleporter", "icon": "TPRTZ0", "displayName": "$MERCH_TAG_PORTABLETELEPORTER", "basePrice": "500", "flavorText": "$MERCH_FLAVOR_PORTABLETELEPORTER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_rearviewmirror", "type": "item", "category": "$MERCH_CAT_REARVIEWMIRROR", "item": "HDRearviewMirror", "icon": "RVMGZ0", "displayName": "$MERCH_TAG_REARVIEWMIRROR", "basePrice": "50", "flavorText": "$MERCH_FLAVOR_REARVIEWMIRROR" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_roomba", "type": "item", "category": "$MERCH_CAT_ROOMBA", "item": "HDRoomba", "icon": "RMBAA1", "displayName": "$MERCH_TAG_ROOMBA", "basePrice": "180", "flavorText": "$MERCH_FLAVOR_ROOMBA" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_secretfinder", "type": "item", "category": "$MERCH_CAT_SECRETFINDER", "item": "HDSecretFinder", "icon": "FNDRA0", "displayName": "$MERCH_TAG_SECRETFINDER", "basePrice": "400", "flavorText": "$MERCH_FLAVOR_SECRETFINDER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_suicidevest", "type": "item", "category": "$MERCH_CAT_SUICIDEVEST", "item": "HDSuicideVest", "icon": "SVSTA0", "displayName": "$MERCH_TAG_SUICIDEVEST", "basePrice": "200", "flavorText": "$MERCH_FLAVOR_SUICIDEVEST" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_superstim", "type": "item", "category": "$MERCH_CAT_SUPERSTIM", "item": "PortableSuperStimpack", "icon": "SSTMA0", "displayName": "$MERCH_TAG_SUPERSTIM", "basePrice": "40", "flavorText": "$MERCH_FLAVOR_SUPERSTIM" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_supplybeacon", "type": "item", "category": "$MERCH_CAT_SUPPLYBEACON", "item": "HDSupplyBeacon", "icon": "SPBCZ0", "displayName": "$MERCH_TAG_SUPPLYBEACON", "basePrice": "400", "flavorText": "$MERCH_FLAVOR_SUPPLYBEACON" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_weaponcrate", "type": "item", "category": "$MERCH_CAT_WEAPONCRATE", "item": "HDWeaponCrate", "icon": "WPCRT0", "displayName": "$MERCH_TAG_WEAPONCRATE", "basePrice": "200", "flavorText": "$MERCH_FLAVOR_WEAPONCRATE" }
+
+newMerchantStoreItem => { "enabled": "#acriv_merch_pzg", "type": "item", "category": "$ACRIV_CAT", "item": "HDOldPersonalShieldGenerator", "icon": "PZGNA0", "displayName": "$TAG_PZG", "basePrice": "1200", "flavorText": "$ACRIVFLAVOR_PZG" }
+newMerchantStoreItem => { "enabled": "#acriv_merch_hindsight", "type": "item", "category": "$ACRIV_CAT", "item": "HDOldRearviewMirror", "icon": "RVMGZ0", "displayName": "$TAG_REARWARDMIRROR", "basePrice": "69", "flavorText": "$ACRIVFLAVOR_HINDSIGHT" }
+
+newMerchantStoreItem => { "enabled": "#hdm_enable_olerum", "type": "item", "category": "$MERCH_CAT_BLUERUM", "item": "UaS_Alcohol_OleRum", "icon": "BTTLD0", "displayName": "$MERCH_TAG_BLUERUM", "basePrice": "400", "flavorText": "$MERCH_FLAVOR_BLUERUM" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_portablecleanser", "type": "item", "category": "$MERCH_CAT_PORTABLECLEANSER", "item": "portablecleanser", "icon": "CLENA0", "displayName": "$MERCH_TAG_PORTABLECLEANSER", "basePrice": "400", "flavorText": "$MERCH_FLAVOR_PORTABLECLEANSER" }
+
+newMerchantStoreItem => { "enabled": "#hdm_enable_handcharger", "type": "item", "category": "$MERCH_CAT_HANDCHARGE", "item": "hdcharger", "icon": "CGPAA0", "displayName": "$MERCH_TAG_HANDCHARGE", "basePrice": "50", "flavorText": "$MERCH_FLAVOR_HANDCHARGE" }
+
+newMerchantStoreItem => { "enabled": "#hdm_enable_corporatearmour", "type": "item", "category": "$MERCH_CAT_CORPORATEARMOUR", "item": "CorporateArmour", "icon": "CARMA0", "displayName": "$MERCH_TAG_CORPORATEARMOUR", "basePrice": "350", "flavorText": "$MERCH_FLAVOR_CORPORATEARMOUR" }
+
+newMerchantStoreItem => { "enabled": "#hdm_enable_fanny", "type": "item", "category": "$MERCH_CAT_FANNY", "item": "VirFannyPack", "icon": "FNNYA0", "displayName": "$MERCH_TAG_FANNY", "basePrice": "#hdm_fanny_price", "flavorText": "$MERCH_FLAVOR_FANNY" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_bbag", "type": "item", "category": "$MERCH_CAT_BBAG", "item": "VirBombBag", "icon": "BBAGA0", "displayName": "$MERCH_TAG_BBAG", "basePrice": "#hdm_bbag_price", "flavorText": "$MERCH_FLAVOR_BBAG" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_burnheal", "type": "item", "category": "$MERCH_CAT_BURNHEAL", "item": "VirBurnHeal", "icon": "VBRNA0", "displayName": "$MERCH_TAG_BURNHEAL", "basePrice": "#hdm_burnheal_price", "flavorText": "$MERCH_FLAVOR_BURNHEAL" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_babuspray", "type": "item", "category": "$MERCH_CAT_BABUSPRAY", "item": "VirBabuSpray", "icon": "BBUSA0", "displayName": "$MERCH_TAG_BABUSPRAY", "basePrice": "#hdm_babuspray_price", "flavorText": "$MERCH_FLAVOR_BABUSPRAY" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_sbadge", "type": "item", "category": "$MERCH_CAT_SBADGE", "item": "VirShieldBadge", "icon": "SHLBA0", "displayName": "$MERCH_TAG_SBADGE", "basePrice": "#hdm_sbadge_price", "flavorText": "$MERCH_FLAVOR_SBADGE" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_batdynamo", "type": "item", "category": "$MERCH_CAT_BATDYNAMO", "item": "VirBatteryDynamo", "icon": "BTRDY0", "displayName": "$MERCH_TAG_BATDYNAMO", "basePrice": "#hdm_batdynamo_price", "flavorText": "$MERCH_FLAVOR_BATDYNAMO" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_nailreloader", "type": "item", "category": "$MERCH_CAT_NAILFIX", "item": "NailReloader", "icon": "VNALV0", "displayName": "$MERCH_TAG_NAILFIX", "basePrice": "#hdm_nailreloader_price", "flavorText": "$MERCH_FLAVOR_NAILFIX" }
+
+newMerchantStoreItem => { "enabled": "#hdm_enable_lunchbox", "type": "item", "category": "$MERCH_CAT_LUNCHBOX", "item": "VIRLunchbox", "icon": "LCBXA0", "displayName": "$MERCH_TAG_LUNCHBOX", "basePrice": "#hdm_lunchbox_price", "flavorText": "$MERCH_FLAVOR_LUNCHBOX" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_mealkit", "type": "item", "category": "$MERCH_CAT_MEALKIT", "item": "VirMealkit", "icon": "MREPA0", "displayName": "$MERCH_TAG_MEALKIT", "basePrice": "#hdm_mealkit_price", "flavorText": "$MERCH_FLAVOR_MEALKIT" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_efs", "type": "item", "category": "$MERCH_CAT_EFS", "item": "VirEFSDevice", "icon": "NMONA0", "displayName": "$MERCH_TAG_EFS", "basePrice": "#hdm_efs_price", "flavorText": "$MERCH_FLAVOR_EFS" }
+
+newMerchantStoreItem => { "enabled": "#hdm_enable_flashlight", "type": "item", "category": "$MERCH_CAT_FLASHLIGHT", "item": "HDFlashlight", "icon": "HDFLA0", "displayName": "$MERCH_TAG_FLASHLIGHT", "basePrice": "50", "flavorText": "$MERCH_FLAVOR_FLASHLIGHT" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_lighter", "type": "item", "category": "$MERCH_CAT_LIGHTER", "item": "HDLighter", "icon": "LTRPA0", "displayName": "$MERCH_TAG_LIGHTER", "basePrice": "10", "flavorText": "$MERCH_FLAVOR_LIGHTER" }
+
+newMerchantStoreItem => { "enabled": "#hdm_enable_xpulsekit", "type": "item", "category": "$MERCH_CAT_CROSSPULSEMODKIT", "item": "CrossPulseModificationKit", "icon": "FKITA0", "displayName": "$MERCH_TAG_CROSSPULSEMODKIT", "basePrice": "100", "flavorText": "$MERCH_FLAVOR_CROSSPULSEMODKIT" }
+
+newMerchantStoreItem => { "enabled": "#hdm_enable_medicalscanner", "type": "item", "category": "$MERCH_CAT_MEDICALSCANNER", "item": "HDScanner", "icon": "MEDIZ0", "displayName": "$MERCH_TAG_MEDICALSCANNER", "basePrice": "25", "flavorText": "$MERCH_FLAVOR_MEDICALSCANNER" }
+
+newMerchantStoreItem => { "enabled": "#hdm_enable_repairspray", "type": "item", "category": "$MERCH_CAT_REPAIRSPRAY", "item": "HDWD40", "icon": "SPRAY0", "displayName": "$MERCH_TAG_REPAIRSPRAY", "basePrice": "150", "flavorText": "$MERCH_FLAVOR_REPAIRSPRAY" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_hevarmour", "type": "item", "category": "$MERCH_CAT_HEVARMOUR", "item": "HDHEVArmour", "icon": "HEVAA0", "displayName": "$MERCH_TAG_HEVARMOUR", "basePrice": "230", "flavorText": "$MERCH_FLAVOR_HEVARMOUR" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_stimpack", "type": "item", "category": "$MERCH_CAT_STIMPACK", "item": "PortableStimpack", "icon": "STIMA0", "displayName": "$MERCH_TAG_STIMPACK", "basePrice": "10", "flavorText": "$MERCH_FLAVOR_STIMPACK" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_bloodbag", "type": "item", "category": "$MERCH_CAT_BLOODBAG", "item": "SecondBlood", "icon": "PBLDA0", "displayName": "$MERCH_TAG_BLOODBAG", "basePrice": "10", "flavorText": "$MERCH_FLAVOR_BLOODBAG" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_medikit", "type": "item", "category": "$MERCH_CAT_MEDIKIT", "item": "PortableMedikit", "icon": "MEDIA0", "displayName": "$MERCH_TAG_MEDIKIT", "basePrice": "20", "flavorText": "$MERCH_FLAVOR_MEDIKIT" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_bluepotion", "type": "item", "category": "$MERCH_CAT_BLUEPOTION", "item": "HDHealingPotion", "icon": "BON1A0", "displayName": "$MERCH_TAG_BLUEPOTION", "basePrice": "70", "flavorText": "$MERCH_FLAVOR_BLUEPOTION" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_berserk", "type": "item", "category": "$MERCH_CAT_BERSERK", "item": "PortableBerserkPack", "icon": "PSTRA0", "displayName": "$MERCH_TAG_BERSERK", "basePrice": "70", "flavorText": "$MERCH_FLAVOR_BERSERK" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_doorbuster", "type": "item", "category": "$MERCH_CAT_DOORBUSTER", "item": "DoorBuster", "icon": "BGRNA3A7", "displayName": "$MERCH_TAG_DOORBUSTER", "basePrice": "25", "flavorText": "$MERCH_FLAVOR_DOORBUSTER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_ladder", "type": "item", "category": "$MERCH_CAT_LADDER", "item": "PortableLadder", "icon": "LADDD0", "displayName": "$MERCH_TAG_LADDER", "basePrice": "90", "flavorText": "$MERCH_FLAVOR_LADDER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_radsuit", "type": "item", "category": "$MERCH_CAT_RADSUIT", "item": "PortableRadsuit", "icon": "SUITA0", "displayName": "$MERCH_TAG_RADSUIT", "basePrice": "100", "flavorText": "$MERCH_FLAVOR_RADSUIT" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_jetpack", "type": "item", "category": "$MERCH_CAT_JETPACK", "item": "HDJetPack", "icon": "JPAKA0", "displayName": "$MERCH_TAG_JETPACK", "basePrice": "120", "flavorText": "$MERCH_FLAVOR_JETPACK" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_summoningtalisman", "type": "item", "category": "$MERCH_CAT_SUMMONINGTALISMAN", "item": "SquadSummoner", "icon": "PLHELMA0", "displayName": "$MERCH_TAG_SUMMONINGTALISMAN", "basePrice": "180", "flavorText": "$MERCH_FLAVOR_SUMMONINGTALISMAN" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_7mmreloader", "type": "item", "category": "$MERCH_CAT_7MMRELOADER", "item": "AutoReloader", "icon": "RLDRA0", "displayName": "$MERCH_TAG_7MMRELOADER", "basePrice": "100", "flavorText": "$MERCH_FLAVOR_7MMRELOADER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_backpack", "type": "item", "category": "$MERCH_CAT_BACKPACK", "item": "WildBackpack", "icon": "BPAKA0", "displayName": "$MERCH_TAG_BACKPACK", "basePrice": "200", "flavorText": "$MERCH_FLAVOR_BACKPACK" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_garrisonarmour", "type": "item", "category": "$MERCH_CAT_GARRISONARMOUR", "item": "GarrisonArmour", "icon": "ARMSB0", "displayName": "$MERCH_TAG_GARRISONARMOUR", "basePrice": "180", "flavorText": "$MERCH_FLAVOR_GARRISONARMOUR" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_battlearmour", "type": "item", "category": "$MERCH_CAT_BATTLEARMOUR", "item": "BattleArmour", "icon": "ARMCB0", "displayName": "$MERCH_TAG_BATTLEARMOUR", "basePrice": "280", "flavorText": "$MERCH_FLAVOR_BATTLEARMOUR" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_soulsphere", "type": "item", "category": "$MERCH_CAT_BLUESPHERE", "item": "soulsphere", "icon": "SOULA0", "displayName": "$MERCH_TAG_BLUESPHERE", "basePrice": "500", "flavorText": "$MERCH_FLAVOR_BLUESPHERE" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_megasphere", "type": "item", "category": "$MERCH_CAT_MEGASPHERE", "item": "megasphere", "icon": "MEGAA0", "displayName": "$MERCH_TAG_MEGASPHERE", "basePrice": "700", "flavorText": "$MERCH_FLAVOR_MEGASPHERE" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_invulnsphere", "type": "item", "category": "$MERCH_CAT_INVULNSPHERE", "item": "invulnerabilitysphere", "icon": "PINVA0", "displayName": "$MERCH_TAG_INVULNSPHERE", "basePrice": "1000", "flavorText": "$MERCH_FLAVOR_INVULNSPHERE" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_herp", "type": "item", "category": "$MERCH_CAT_HERP", "item": "herpusable", "icon": "HERPA7A3", "displayName": "$MERCH_TAG_HERP", "basePrice": "400", "flavorText": "$MERCH_FLAVOR_HERP" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_derp", "type": "item", "category": "$MERCH_CAT_DERP", "item": "derpusable", "icon": "DERPA7A3", "displayName": "$MERCH_TAG_DERP", "basePrice": "200", "flavorText": "$MERCH_FLAVOR_DERP" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_automap", "type": "item", "category": "$MERCH_CAT_ALLMAP", "item": "allmap", "icon": "PMAPA0", "displayName": "$MERCH_TAG_ALLMAP", "basePrice": "300", "flavorText": "$MERCH_FLAVOR_ALLMAP" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_liteamp", "type": "item", "category": "$MERCH_CAT_LIGHTAMPGOGGLES", "item": "infrared", "icon": "PVISB0", "displayName": "$MERCH_TAG_LIGHTAMPGOGGLES", "basePrice": "200", "flavorText": "$MERCH_FLAVOR_LIGHTAMPGOGGLES" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_bluecard", "type": "item", "category": "$MERCH_CAT_BLUEKEYCARD", "item": "BlueCard", "icon": "BKEYB0", "displayName": "$MERCH_TAG_BLUEKEYCARD", "basePrice": "300", "flavorText": "$MERCH_FLAVOR_BLUEKEYCARD" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_redcard", "type": "item", "category": "$MERCH_CAT_REDKEYCARD", "item": "RedCard", "icon": "RKEYB0", "displayName": "$MERCH_TAG_REDKEYCARD", "basePrice": "300", "flavorText": "$MERCH_FLAVOR_REDKEYCARD" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_yellowcard", "type": "item", "category": "$MERCH_CAT_YELLOWKEYCARD", "item": "YellowCard", "icon": "YKEYB0", "displayName": "$MERCH_TAG_YELLOWKEYCARD", "basePrice": "300", "flavorText": "$MERCH_FLAVOR_YELLOWKEYCARD" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_blueskull", "type": "item", "category": "$MERCH_CAT_BLUESKULL", "item": "blueskull", "icon": "BSKUA0", "displayName": "$MERCH_TAG_BLUESKULL", "basePrice": "300", "flavorText": "$MERCH_FLAVOR_BLUESKULL" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_redskull", "type": "item", "category": "$MERCH_CAT_REDSKULL", "item": "redskull", "icon": "RSKUA0", "displayName": "$MERCH_TAG_REDSKULL", "basePrice": "300", "flavorText": "$MERCH_FLAVOR_REDSKULL" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_yellowskull", "type": "item", "category": "$MERCH_CAT_YELLOWSKULL", "item": "yellowskull", "icon": "YSKUA0", "displayName": "$MERCH_TAG_YELLOWSKULL", "basePrice": "300", "flavorText": "$MERCH_FLAVOR_YELLOWSKULL" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_iedkit", "type": "item", "category": "$MERCH_CAT_IEDKIT", "item": "HDIEDKit", "icon": "IEDKA0", "displayName": "$MERCH_TAG_IEDKIT", "basePrice": "10", "flavorText": "$MERCH_FLAVOR_IEDKIT" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_shieldcore", "type": "item", "category": "$MERCH_CAT_SHIELDCORE", "item": "ShieldCore", "icon": "BON2A0", "displayName": "$MERCH_TAG_SHIELDCORE", "basePrice": "1024", "flavorText": "$MERCH_FLAVOR_SHIELDCORE" }
+
+newMerchantStoreItem => { "enabled": "#hdm_enable_persiapotionsmall", "type": "item", "category": "$MERCH_CAT_POP", "item": "ZSPOPFlatHealPotion", "icon": "POPHA0", "displayName": "$MERCH_TAG_POP", "basePrice": "80", "flavorText": "$MERCH_FLAVOR_POP" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_persiapotionbig", "type": "item", "category": "$MERCH_CAT_POPBIG", "item": "ZSPOPFeatherfallPotion", "icon": "POPFA0", "displayName": "$MERCH_TAG_POPBIG", "basePrice": "90", "flavorText": "$MERCH_FLAVOR_POPBIG" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_persiapotionsmall", "type": "item", "category": "$MERCH_CAT_POP", "item": "ZSPOPPoisonPotion", "icon": "POPPA0", "displayName": "$MERCH_TAG_POP", "basePrice": "80", "flavorText": "$MERCH_FLAVOR_POP" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_persiapotionbig", "type": "item", "category": "$MERCH_CAT_POPBIG", "item": "ZSPOPLifeEnhancePotion", "icon": "POPLA0", "displayName": "$MERCH_TAG_POPBIG", "basePrice": "90", "flavorText": "$MERCH_FLAVOR_POPBIG" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_persiapotionbig", "type": "item", "category": "$MERCH_CAT_POPBIG", "item": "ZSPOPVisionflipPotion", "icon": "POPVA0", "displayName": "$MERCH_TAG_POPBIG", "basePrice": "90", "flavorText": "$MERCH_FLAVOR_POPBIG" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_persiapotionsmall", "type": "item", "category": "$MERCH_CAT_POP", "item": "ZSPOPDoubleSpeedPotion", "icon": "POPHA0", "displayName": "$MERCH_TAG_POP", "basePrice": "80", "flavorText": "$MERCH_FLAVOR_POP" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_persiapotionsmall", "type": "item", "category": "$MERCH_CAT_POP", "item": "ZSPOPDoubleMeleePotion", "icon": "POPMA0", "displayName": "$MERCH_TAG_POP", "basePrice": "80", "flavorText": "$MERCH_FLAVOR_POP" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_orangejoe", "type": "item", "category": "$MERCH_CAT_OMORJOE", "item": "UaS_OrangeJoeMRE", "icon": "ORJEA0", "displayName": "$MERCH_TAG_OMORJOE", "basePrice": "10", "flavorText": "$MERCH_FLAVOR_OMORJOE" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_omorviolin", "type": "item", "category": "$MERCH_CAT_OMORLIN", "item": "UaS_ViolinMRE", "icon": "VIOLA0", "displayName": "$MERCH_TAG_OMORLIN", "basePrice": "100", "flavorText": "$MERCH_FLAVOR_OMORLIN" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_lightjetpack", "type": "item", "category": "$MERCH_CAT_JETLIGHT", "item": "HDLightJetPack", "icon": "LJPKA0", "displayName": "$MERCH_TAG_JETLIGHT", "basePrice": "60", "flavorText": "$MERCH_FLAVOR_JETLIGHT" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_carcanoscope", "type": "item", "category": "$MERCH_CAT_CARCANOSCOPE", "item": "HDCarcanoScope", "icon": "m38scpp", "displayName": "$MERCH_TAG_CARCANOSCOPE", "basePrice": "70", "flavorText": "$MERCH_FLAVOR_CARCANOSCOPE" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_purse", "type": "item", "category": "$MERCH_CAT_PURSE", "item": "Purse", "icon": "purse", "displayName": "$MERCH_TAG_PURSE", "basePrice": "40", "flavorText": "$MERCH_FLAVOR_PURSE" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_requisitionkit", "type": "item", "category": "$MERCH_CAT_REQUISITIONKIT", "item": "VelvetAdhesive", "icon": "VADHA0", "displayName": "$MERCH_TAG_REQUISITIONKIT", "basePrice": "450", "flavorText": "$MERCH_FLAVOR_REQUISITIONKIT" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_cacoplushie", "type": "item", "category": "$MERCH_CAT_CACODEMONPLUSHIE", "item": "KiriCacodemonPlushie", "icon": "CCPLA0", "displayName": "$MERCH_TAG_CACODEMONPLUSHIE", "basePrice": "1000", "flavorText": "$MERCH_FLAVOR_CACODEMONPLUSHIE" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_gretchencounter", "type": "item", "category": "$MERCH_CAT_GRETCHENCOUNTER", "item": "gretchencounter", "icon": "KGCPA0", "displayName": "$MERCH_TAG_GRETCHENCOUNTER", "basePrice": "200", "flavorText": "$MERCH_FLAVOR_GRETCHENCOUNTER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_jumpercables", "type": "item", "category": "$MERCH_CAT_JUMPERCABLES", "item": "JumperCablesUsable", "icon": "JMPKA0", "displayName": "$MERCH_TAG_JUMPERCABLES", "basePrice": "100", "flavorText": "$MERCH_FLAVOR_JUMPERCABLES" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_spraycan", "type": "item", "category": "$MERCH_CAT_SPRAYCAN", "item": "SnekTechSprayer", "icon": "KSPRB0", "displayName": "$MERCH_TAG_SPRAYCAN", "basePrice": "10", "flavorText": "$MERCH_FLAVOR_SPRAYCAN" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_adhesive", "type": "item", "category": "$MERCH_CAT_ADHESIVE", "item": "HDReqKitBox", "storeAmount": "@Multiply", "storeAmount.valueA": "@Random", "storeAmount.valueA.min": "2", "storeAmount.valueA.max": "5", "storeAmount.valueB": "#hdm_stock_item", "icon": "REQQA0", "displayName": "$MERCH_TAG_ADHESIVE", "basePrice": "125", "flavorText": "$MERCH_FLAVOR_ADHESIVE" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_augcanister", "type": "item", "category": "$MERCH_CAT_AUGCANISTER", "item": "DD_AugmentationCanister", "icon": "AGCNA0", "displayName": "$MERCH_TAG_AUGCANISTER", "basePrice": "500", "flavorText": "$MERCH_FLAVOR_AUGCANISTER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_augupgrade", "type": "item", "category": "$MERCH_CAT_AUGUPGRADE", "item": "DD_AugmentationUpgradeCanister", "icon": "AUCNA0", "displayName": "$MERCH_TAG_AUGUPGRADE", "basePrice": "250", "flavorText": "$MERCH_FLAVOR_AUGUPGRADE" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_bioelectriccell", "type": "item", "category": "$MERCH_CAT_BIOELECTRICCELL", "item": "DD_BioelectricCell", "storeAmount": "@Multiply", "storeAmount.valueA": "@Random", "storeAmount.valueA.min": "1", "storeAmount.valueA.max": "3", "storeAmount.valueB": "#hdm_stock_item", "icon": "BCELA0", "displayName": "$MERCH_TAG_BIOELECTRICCELL", "basePrice": "40", "flavorText": "$MERCH_FLAVOR_BIOELECTRICCELL" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_hhelmet", "type": "item", "category": "$MERCH_CAT_HHELMET", "item": "HudHelmet", "icon": "HELMA0", "displayName": "$MERCH_TAG_HHELMET", "basePrice": "80", "flavorText": "$MERCH_FLAVOR_HHELMET" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_glattachment", "type": "item", "category": "$MERCH_CAT_GLATTACHMENT", "item": "GLAttachAmmo", "icon": "rifglat", "displayName": "$MERCH_TAG_GLATTACHMENT", "basePrice": "30", "flavorText": "$MERCH_FLAVOR_GLATTACHMENT" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_reflexattachment", "type": "item", "category": "$MERCH_CAT_REFLEXATTACHMENT", "item": "ReflexAttachAmmo", "icon": "RFATA0", "displayName": "$MERCH_TAG_REFLEXATTACHMENT", "basePrice": "10", "flavorText": "$MERCH_FLAVOR_REFLEXATTACHMENT" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_factoryreloader", "type": "item", "category": "$MERCH_CAT_FACTORYRELOADER", "item": "FactoryAutoReloader", "icon": "FTRLA0", "displayName": "$MERCH_TAG_FACTORYRELOADER", "basePrice": "200", "flavorText": "$MERCH_FLAVOR_FACTORYRELOADER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_fannypack", "type": "item", "category": "$MERCH_CAT_FANNYPACK", "item": "CH_FannyPack", "icon": "CHFPA0", "displayName": "$MERCH_TAG_FANNYPACK", "basePrice": "100", "flavorText": "$MERCH_FLAVOR_FANNYPACK" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_ballcrafter", "type": "item", "category": "$MERCH_CAT_BALLCRAFTER", "item": "B_BallCrafter", "icon": "CFBNC0", "displayName": "$MERCH_TAG_BALLCRAFTER", "basePrice": "125", "flavorText": "$MERCH_FLAVOR_BALLCRAFTER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_casecrafter", "type": "item", "category": "$MERCH_CAT_CASECRAFTER", "item": "B_CaseCrafter", "icon": "CFBNB0", "displayName": "$MERCH_TAG_CASECRAFTER", "basePrice": "125", "flavorText": "$MERCH_FLAVOR_CASECRAFTER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_bulletassembler", "type": "item", "category": "$MERCH_CAT_BULLETASSEMBLER", "item": "B_BulletAssembler", "icon": "CFBND0", "displayName": "$MERCH_TAG_BULLETASSEMBLER", "basePrice": "125", "flavorText": "$MERCH_FLAVOR_BULLETASSEMBLER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_rocketassembler", "type": "item", "category": "$MERCH_CAT_ROCKETASSEMBLER", "item": "B_RocketAssembler", "icon": "CFBNA0", "displayName": "$MERCH_TAG_ROCKETASSEMBLER", "basePrice": "200", "flavorText": "$MERCH_FLAVOR_ROCKETASSEMBLER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_m249reloader", "type": "item", "category": "$MERCH_CAT_M249RELOADER", "item": "B_M249_Reloader", "icon": "BRLAA0", "displayName": "$MERCH_TAG_M249RELOADER", "basePrice": "100", "flavorText": "$MERCH_FLAVOR_M249RELOADER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_bluepack", "type": "item", "category": "$MERCH_CAT_BLUEPACK", "item": "PortableBluepack", "icon": "PBLUA0", "displayName": "$MERCH_TAG_BLUEPACK", "basePrice": "100", "flavorText": "$MERCH_FLAVOR_BLUEPACK" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_dork", "type": "item", "category": "$MERCH_CAT_DORK", "item": "DORKUsable", "icon": "DORKA1", "displayName": "$MERCH_TAG_DORK", "basePrice": "500", "flavorText": "$MERCH_FLAVOR_DORK" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_ectdevice", "type": "item", "category": "$MERCH_CAT_ECTD", "item": "ECTDevice", "icon": "ECTDB0", "displayName": "$MERCH_TAG_ECTD", "basePrice": "300", "flavorText": "$MERCH_FLAVOR_ECTD" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_rifcontroller", "type": "item", "category": "$MERCH_CAT_RIFC", "item": "RIFController", "icon": "RIFCB0", "displayName": "$MERCH_TAG_RIFC", "basePrice": "600", "flavorText": "$MERCH_FLAVOR_RIFC" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_magemedallion", "type": "item", "category": "$MERCH_CAT_MAGEMEDALLION", "item": "hdmagemedallion", "icon": "MMDAA0", "displayName": "$MERCH_TAG_MAGEMEDALLION", "basePrice": "500", "flavorText": "$MERCH_FLAVOR_MAGEMEDALLION" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_greenpotion", "type": "item", "category": "$MERCH_CAT_GREENPOTION", "item": "hdgreenpotion", "icon": "BN3AA0", "displayName": "$MERCH_TAG_GREENPOTION", "basePrice": "100", "flavorText": "$MERCH_FLAVOR_GREENPOTION" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_zradar", "type": "item", "category": "$MERCH_CAT_ZRADAR", "item": "PortableZRadar", "icon": "ZRDRA0", "displayName": "$MERCH_TAG_ZRADAR", "basePrice": "500", "flavorText": "$MERCH_FLAVOR_ZRADAR" }
+
+newMerchantStoreItem => { "enabled": "#hdm_enable_cacoplush", "type": "item", "category": "$MERCH_CAT_CACOPLUSH", "item": "CacoPlushDoll", "icon": "CCPLA0", "displayName": "$MERCH_TAG_CACOPLUSH", "basePrice": "20", "flavorText": "$MERCH_FLAVOR_CACOPLUSH" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_radicola", "type": "item", "category": "$MERCH_CAT_RADICOLA", "item": "HDRadiCola", "icon": "RDCLA0", "displayName": "$MERCH_TAG_RADICOLA", "basePrice": "2", "flavorText": "$MERCH_FLAVOR_RADICOLA" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_antigravboots", "type": "item", "category": "$MERCH_CAT_ANTIGRAVBOOTS", "item": "AntiGravBoots", "icon": "AGRVA0", "displayName": "$MERCH_TAG_ANTIGRAVBOOTS", "basePrice": "150", "flavorText": "$MERCH_FLAVOR_ANTIGRAVBOOTS" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_antiradboots", "type": "item", "category": "$MERCH_CAT_ANTIRADBOOTS", "item": "ProtectiveRadBoots", "icon": "RDBTA0", "displayName": "$MERCH_TAG_ANTIRADBOOTS", "basePrice": "100", "flavorText": "$MERCH_FLAVOR_ANTIRADBOOTS" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_fieldmedickit", "type": "item", "category": "$MERCH_CAT_FIELDMEDICKIT", "item": "HDFieldMedicKit", "icon": "FMKTA0", "displayName": "$MERCH_TAG_FIELDMEDICKIT", "basePrice": "10", "flavorText": "$MERCH_FLAVOR_FIELDMEDICKIT" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_firstaidspray", "type": "item", "category": "$MERCH_CAT_FIRSTAIDSPRAY", "item": "HDFirstAidSpray", "icon": "FAIDA0", "displayName": "$MERCH_TAG_FIRSTAIDSPRAY", "basePrice": "10", "flavorText": "$MERCH_FLAVOR_FIRSTAIDSPRAY" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_halfpack", "type": "item", "category": "$MERCH_CAT_HALFPACK", "item": "WildHalfPack", "icon": "HPAKA0", "displayName": "$MERCH_TAG_HALFPACK", "basePrice": "120", "flavorText": "$MERCH_FLAVOR_HALFPACK" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_radiradio", "type": "item", "category": "$MERCH_CAT_RADIRADIO", "item": "HDPocketRadio", "icon": "RDIOA0", "displayName": "$MERCH_TAG_RADIRADIO", "basePrice": "120", "flavorText": "$MERCH_FLAVOR_RADIRADIO" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_pocketlamp", "type": "item", "category": "$MERCH_CAT_POCKETLAMP", "item": "HDPocketLamp", "icon": "plmpa0", "displayName": "$MERCH_TAG_POCKETLAMP", "basePrice": "100", "flavorText": "$MERCH_FLAVOR_POCKETLAMP" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_leatherarmour", "type": "item", "category": "$MERCH_CAT_LEATHERARMOUR", "item": "HDLeatherArmour", "icon": "JAKTA0", "displayName": "$MERCH_TAG_LEATHERARMOUR", "basePrice": "100", "flavorText": "$MERCH_FLAVOR_LEATHERARMOUR" }
+
+newMerchantStoreItem => { "enabled": "#hdm_enable_10mmreloader", "type": "item", "category": "$MERCH_CAT_10MMRELOADER", "item": "TenMilAutoReloader", "icon": "RLD1A0", "displayName": "$MERCH_TAG_10MMRELOADER", "basePrice": "90", "flavorText": "$MERCH_FLAVOR_10MMRELOADER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_300savagereloader", "type": "item", "category": "$MERCH_CAT_300SAVAGERELOADER", "item": "SavageAutoReloader", "icon": "SRLDA0", "displayName": "$MERCH_TAG_300SAVAGERELOADER", "basePrice": "90", "flavorText": "$MERCH_FLAVOR_300SAVAGERELOADER" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_762tokarevreloader", "type": "item", "category": "$MERCH_CAT_762TOKAREVRELOADER", "item": "TokarevAutoReloader", "icon": "RDT7A0", "displayName": "$MERCH_TAG_762TOKAREVRELOADER", "basePrice": "90", "flavorText": "$MERCH_FLAVOR_762TOKAREVRELOADER" }
+
+newMerchantStoreItem => { "enabled": "#hdm_enable_gasmask", "type": "item", "category": "$MERCH_CAT_GASMASK", "item": "Despicyto", "icon": "DSPGA0", "displayName": "$MERCH_TAG_GASMASK", "basePrice": "120", "flavorText": "$MERCH_FLAVOR_GASMASK" }
+
+newMerchantStoreItem => { "enabled": "#hdm_enable_gunsmithpouch", "type": "item", "category": "$MERCH_CAT_GUNSMITHPOUCH", "item": "GunsmithPouch", "icon": "GSPPA0", "displayName": "$MERCH_TAG_GUNSMITHPOUCH", "basePrice": "100", "flavorText": "$MERCH_FLAVOR_GUNSMITHPOUCH" }
+newMerchantStoreItem => { "enabled": "#hdm_enable_url", "type": "item", "category": "$MERCH_CAT_URL", "item": "HDUniversalReloader", "icon": "URLDA0", "displayName": "$MERCH_TAG_URL", "basePrice": "500", "flavorText": "$MERCH_FLAVOR_URL" }
 
 // Bounty Targets, tweaked from UZHDTweaks
 newMerchantBountyTarget => { "name": "AltisShotgunner", "value": "200" }
