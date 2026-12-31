@@ -245,10 +245,10 @@ newMerchantStoreItem => { "type": "uas", "category": "$MERCH_CAT_PACKS", "item":
 
 // Mortis Munitions
 newMerchantStoreItem => { "type": "mortismunitions", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "HDTaronga", "icon": "HRFPA0", "displayName": "$MERCH_TAG_TARONGA", "basePrice": "#hdm_taronga_price", "flavorText": "$MERCH_FLAVOR_TARONGA" }
-newMerchantStoreItem => { "type": "mortismunitions", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "HDCurrawong", "icon": "CWRPA0", "displayName": "$MERCH_TAG_CURRAWONG", "basePrice": "#hdm_currawong_price", "flavorText": "$MERCH_FLAVOR_CURRAWONG" }
+newMerchantStoreItem => { "type": "mortismunitions", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "HDCurrawong", "icon": "CWGSA0", "displayName": "$MERCH_TAG_CURRAWONG", "basePrice": "#hdm_currawong_price", "flavorText": "$MERCH_FLAVOR_CURRAWONG" }
 newMerchantStoreItem => { "type": "mortismunitions", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "HDShotPistol", "icon": "SPIPA0", "displayName": "$MERCH_TAG_SHOTPISTOL", "basePrice": "#hdm_shotpistol_price", "flavorText": "$MERCH_FLAVOR_SHOTPISTOL" }
 newMerchantStoreItem => { "type": "mortismunitions", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "JuncoPistol", "icon": "JNCOP0", "displayName": "$MERCH_TAG_JUNCO", "basePrice": "#hdm_junco_price", "flavorText": "$MERCH_FLAVOR_JUNCO" }
-newMerchantStoreItem => { "type": "mortismunitions", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "HDTrocaz", "icon": "JNCOP0", "displayName": "$MERCH_TAG_TROCAZ", "basePrice": "#hdm_trocaz_price", "flavorText": "$MERCH_FLAVOR_TROCAZ" }\
+newMerchantStoreItem => { "type": "mortismunitions", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "HDTrocaz", "icon": "JNCOP0", "displayName": "$MERCH_TAG_TROCAZ", "basePrice": "#hdm_trocaz_price", "flavorText": "$MERCH_FLAVOR_TROCAZ" }
 newMerchantStoreItem => { "type": "mortismunitions", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "MM_Cayanesis", "icon": "CYNPA0", "displayName": "$MERCH_TAG_CAYANESIS", "basePrice": "#hdm_cayanesis_price", "flavorText": "$MERCH_FLAVOR_CAYANESIS" }
 newMerchantStoreItem => { "type": "mortismunitions", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "HD_Wigeon", "icon": "WGNPA0", "displayName": "$MERCH_TAG_WIGEON", "basePrice": "#hdm_wigeon_price", "flavorText": "$MERCH_FLAVOR_WIGEON" }
 newMerchantStoreItem => { "type": "mortismunitions", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "HDPochard", "icon": "PCGLA0", "displayName": "$MERCH_TAG_POCHARD", "basePrice": "#hdm_pochard_price", "flavorText": "$MERCH_FLAVOR_POCHARD" }
@@ -274,6 +274,7 @@ newMerchantStoreItem => { "type": "mortismunitions", "category": "$MERCH_CAT_MOR
 
 newMerchantStoreItem => { "type": "mortismunitions", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "UaS_GyroStabilizer", "icon": "UGSIR0", "displayName": "$MERCH_TAG_GYROSTABILIZER", "basePrice": "150", "flavorText": "$MERCH_FLAVOR_GYROSTABILIZER" }
 newMerchantStoreItem => { "type": "mortismunitions", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "PortableRadsuit", "icon": "SUITA0", "displayName": "$MERCH_TAG_RADSUIT", "basePrice": "100", "flavorText": "$MERCH_FLAVOR_RADSUIT" }
+newMerchantStoreItem => { "type": "mortismunitions", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "GarrisonArmour", "icon": "ARMSB0", "displayName": "$MERCH_TAG_GARRISONARMOUR", "basePrice": "180", "flavorText": "$MERCH_FLAVOR_GARRISONARMOUR" }
 
 // Virid Inc.
 newMerchantStoreItem => { "type": "viridinc", "category": "$MERCH_CAT_VIRID", "item": "VirE54", "icon": "E54RY0", "displayName": "$MERCH_TAG_E54", "basePrice": "#hdm_e54_price", "flavorText": "$MERCH_FLAVOR_E54" }
